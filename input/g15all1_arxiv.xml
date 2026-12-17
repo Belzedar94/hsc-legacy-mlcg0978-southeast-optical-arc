@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XUHCBs4GOQ7ID7Dt+1EQrICxOuI</id>
+  <title>arXiv Query: search_query=all:"VIII Zw 258" OR all:"ZW VIII 258" OR all:"13113304-0036260" OR all:"TGN329Z038" OR all:"131132-003710" OR all:"131132.3-003713" OR all:"131132.06-003718" OR all:"131132.30-003713"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-12-17T18:37:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22VIII+Zw+258%22+OR+(all:%22ZW+VIII+258%22+OR+(all:%2213113304-0036260%22+OR+(all:%22TGN329Z038%22+OR+(all:%22131132-003710%22+OR+(all:%22131132.3-003713%22+OR+(all:%22131132.06-003718%22+OR+all:%22131132.30-003713%22))))))&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

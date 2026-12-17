@@ -1,0 +1,271 @@
+{
+  "catalogs": {
+    "aliases": 43,
+    "aliases_scope": "Original frozen search only",
+    "desmons_nearest_deg": 46.14032629133016,
+    "desmons_rows": 34331,
+    "distance_origin": "Template midpoint",
+    "sga_ids_in_PGC1139156_GROUP": {
+      "PGC045785": "278670",
+      "PGC1138789": "1428122",
+      "PGC1139156": "694027"
+    },
+    "skydex_catalog_rows": 27,
+    "skydex_nearest_deg": 5.585206556316666,
+    "skydex_scope": "Four historical CSVs, distinct from the R1 hunt list in V0.md",
+    "weston_2017": {
+      "northern_pair": [
+        "nyu78074",
+        "nyu78075"
+      ],
+      "type": "I"
+    }
+  },
+  "conditional_tidal_grade": "B · E1 · [OBJ]",
+  "contrast_unit": "nMgy/arcsec^2",
+  "detection": {
+    "definition": "Lower of the two camera medians of sector (g+r)/2 contrasts",
+    "floor": 0.00630957344480193,
+    "paired_positive": 11,
+    "passed": true,
+    "score": 0.007615513300361929,
+    "sealed_flank_arcsec": 14,
+    "usable": 11,
+    "zone_half_width_arcsec": 4
+  },
+  "external_checks": "R1 PS1 and SDSS DR17 imaging results are documented separately in input/r1_context.json and are outside this replay.",
+  "external_legacy_i": {
+    "bootstrap": {
+      "block_size": 2,
+      "draws": 16000,
+      "r_minus_i_p16_p84": [
+        0.0592047145559107,
+        0.3418710636633051
+      ],
+      "relative_to_divider_p16_p84": [
+        -0.3334548693753438,
+        0.10030472909153976
+      ],
+      "retained": 11,
+      "seed": 0
+    },
+    "cirrus": "Unresolved. Colour and W3 neither establish nor exclude foreground cirrus.",
+    "contrast_i": 0.0179606200908715,
+    "external_to_grz": true,
+    "file": "input/external_legacy_i.fits",
+    "g_minus_r": 0.8121125123900441,
+    "mu_i_AB": 26.864196683454235,
+    "r_minus_i": 0.28530598086226533,
+    "roman_divider": 0.28920838032771895,
+    "sha256": "1233056599cf31056aaf0714ce7352c57d13653947be337d81cf83cb09ba104d",
+    "used_for_detection": false
+  },
+  "flank_sensitivity": [
+    {
+      "H_(g+r)/2": 0.007819954626826027,
+      "Hr": 0.010703850690506823,
+      "L_(g+r)/2": 0.00842438465709825,
+      "Lr": 0.014052558989334633,
+      "above_floor": true,
+      "controls": 134,
+      "flank_arcsec": 10,
+      "floor": 0.00630957344480193,
+      "max_control": 0.0011171364261827988,
+      "paired_positive": 11,
+      "passed": true,
+      "passing_controls": 0,
+      "score": 0.007819954626826027,
+      "sealed": false,
+      "usable": 11
+    },
+    {
+      "H_(g+r)/2": 0.007615513300361929,
+      "Hr": 0.010659206038340821,
+      "L_(g+r)/2": 0.009937957205556104,
+      "Lr": 0.013810167125273214,
+      "above_floor": true,
+      "controls": 132,
+      "flank_arcsec": 14,
+      "floor": 0.00630957344480193,
+      "max_control": 0.0016158027214089143,
+      "paired_positive": 11,
+      "passed": true,
+      "passing_controls": 0,
+      "score": 0.007615513300361929,
+      "sealed": true,
+      "usable": 11
+    },
+    {
+      "H_(g+r)/2": 0.005638362285012388,
+      "Hr": 0.008423649450094953,
+      "L_(g+r)/2": 0.010669151099587552,
+      "Lr": 0.0145551424441262,
+      "above_floor": false,
+      "controls": 126,
+      "flank_arcsec": 18,
+      "floor": 0.00630957344480193,
+      "max_control": 0.001316714823607203,
+      "paired_positive": 11,
+      "passed": false,
+      "passing_controls": 0,
+      "score": 0.005638362285012388,
+      "sealed": false,
+      "usable": 11
+    },
+    {
+      "H_(g+r)/2": 0.005232971392618043,
+      "Hr": 0.007945927790140462,
+      "L_(g+r)/2": 0.01034569639377534,
+      "Lr": 0.013695100173546412,
+      "above_floor": false,
+      "controls": 126,
+      "flank_arcsec": 19,
+      "floor": 0.00630957344480193,
+      "max_control": 0.0012490746493432968,
+      "paired_positive": 11,
+      "passed": false,
+      "passing_controls": 0,
+      "score": 0.005232971392618043,
+      "sealed": false,
+      "usable": 11
+    }
+  ],
+  "galaxy": {
+    "conditional_kpc": 84.24466120947417,
+    "diffuse_light_redshift": null,
+    "dv_kms": 179.08358713189784,
+    "length_assumption": "If associated, use southern SDSS galaxy z_sdss as distance proxy for projected template length.",
+    "scale_kpc_arcsec": 0.815348569900735,
+    "z_background": 1.292607069947608,
+    "z_desi": 0.04123535518957357,
+    "z_group": 0.0414,
+    "z_lines": 0.04112185653197644,
+    "z_north": 0.04185734602850223,
+    "z_sdss": 0.04127608612179756
+  },
+  "geometry": {
+    "E0": 158.0,
+    "R": 148.0,
+    "S0": -69.0,
+    "dec0": -0.620382,
+    "hi": 70.0,
+    "lo": 30.0,
+    "ra0": 197.88461
+  },
+  "imaging_grade": "A · E2 · [OBJ]",
+  "injection": {
+    "inserted_peak": [
+      0.01,
+      0.022,
+      0.032,
+      0.01,
+      0.022,
+      0.032
+    ],
+    "paired_positive": 10,
+    "passed": true,
+    "position": [
+      -43.0,
+      -79.0,
+      0.0
+    ],
+    "recovered_peak": [
+      0.009394936951133607,
+      0.020445635074159002,
+      0.029283266640076442,
+      0.009834297357068113,
+      0.021322368976466888,
+      0.027071950083612708
+    ],
+    "score": 0.009713523824688134,
+    "usable": 11
+  },
+  "inputs": 43,
+  "nulls": {
+    "distinct_midpoints": 23,
+    "max_score": 0.0016158027214089143,
+    "median": -0.0005048820198145335,
+    "passed": 0,
+    "tested": 132
+  },
+  "photometry": {
+    "FWHM_arcsec": [
+      4.8757012428289315,
+      4.48632355795459,
+      5.572138983612634,
+      7.81888876519959,
+      6.484663796225004,
+      6.55186730810146
+    ],
+    "HSC_minus_Legacy_grz_mag": [
+      0.38341686152903875,
+      0.28118519309618506,
+      0.5227083510530335
+    ],
+    "bands": [
+      "Hg",
+      "Hr",
+      "Hz",
+      "Lg",
+      "Lr",
+      "Lz"
+    ],
+    "centers_arcsec": [
+      2.1174372627582736,
+      2.242281595303357,
+      2.275789051787362,
+      2.2116488197363697,
+      2.191525550964013,
+      1.9234225895961663
+    ],
+    "gr": [
+      0.9143441808228978,
+      0.8121125123900441
+    ],
+    "mu": [
+      28.345032038235583,
+      27.430687857412686,
+      26.77735079528967,
+      27.961615176706545,
+      27.1495026643165,
+      26.254642444236637
+    ],
+    "references": 13,
+    "registration_median_as": [
+      -0.001547125256788405,
+      0.044506662999768215
+    ],
+    "relative_scale": [
+      28.22313210641131,
+      25.160513623127375,
+      26.498433278219714
+    ],
+    "relative_scatter": [
+      0.030678907754909394,
+      0.07217589218485455,
+      0.02781564504005686
+    ]
+  },
+  "priority_scope": "Only this masked southeast track. No claim of first group interaction evidence.",
+  "scope": "Resolved HSC-SSP and DECam Legacy DR10 geometry and local contrast. The diffuse light has no direct spectroscopic redshift.",
+  "section_arcsec": 103.3234917180643,
+  "sky": {
+    "closest_bright_center_arcsec": 41.894937952137006,
+    "closest_center_G": 19.110882,
+    "closest_center_arcsec": 18.134864944011806,
+    "desi_on": 0,
+    "gaia_on": 0,
+    "gaia_rows": 74
+  },
+  "source_mask_fraction": 0.19250216262975778,
+  "subject": "Optical ridge southeast of MLCG 0978. Tidal association is conditional.",
+  "w3_controls": {
+    "at_least_target": 65,
+    "calibrated_optical_to_W3_veto": false,
+    "median_DN": -0.04208126597882256,
+    "scaled_mad_DN": 0.2603680957991854,
+    "tested": 132
+  },
+  "w3_mad_DN": 0.4008541362462759,
+  "w3_median_DN": -0.037671498763984346
+}

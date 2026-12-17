@@ -1,0 +1,83 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T19:58:14 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T19:58:14	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F269%2F3&-c=197.902074+-0.632708&-c.rm=5&-out.max=120&-out.add=_RAJ%2C_DEJ	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=197.902074-00.632708,rm=5.	
+#Constraint -out.add=_RAJ,_DEJ
+
+#RESOURCE=yCat_22690003
+#Name: J/ApJS/269/3
+#Title: Siena Galaxy Atlas 2020 (SGA-2020) (Moustakas+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/269/3	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/269/3	    IVOID of underlying data collection
+#INFO	creator=Moustakas J.	    First author or institution
+#INFO	cites=bibcode:2023ApJS..269....3M	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/269/3	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22690003	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_269_3_sga2020:
+#Name: J/ApJS/269/3/sga2020
+#Title: Ellipse-fitting results
+#Column	_RAJ2000	(F13.9)	Right ascension (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DEJ2000	(F13.9)	Declination (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+#Column	ID	(I7)	[2/5005247] SGA unique identification number (SGA_ID)	[ucd=meta.id;meta.main]
+#Column	Name	(a29)	Unique galaxy name (GALAXY)	[ucd=meta.id]
+#Column	PGC	(I7)	[1/6740716]? Unique identifier from the Principal Catalogue of Galaxies (Paturel+ 1989, VII/119 ; obsoleted by VII/237) (PGC)	[ucd=meta.id]
+#Column	MType	(a9)	Visual morphological type from HyperLeda (if available) (MORPHTYPE)	[ucd=src.morph.type]
+#Column	z-LEDA	(F9.5)	[-0.003/4.4]? Heliocentric redshift from HyperLeda; a NULL value does not imply that no redshift exists (Z_LEDA)	[ucd=src.redshift]
+#Column	Ref	(A13)	Reference indicating the origin of the object (REF) (2)	[ucd=meta.ref;pos.frame]
+#Column	Group	(a29)	Group name, constructed from the name of its largest member (see Section 2.2). For isolated galaxies, identical to Name (GROUP_NAME)	[ucd=meta.id.parent]
+#Column	Nm	(I2)	[1/13] Number of group members (i.e., group multiplicity) (GROUP_MULT)	[ucd=meta.number]
+#Column	RAJ2000	(F11.7)	Right ascension (J2000) based on The Tractor model fit (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000) based on The Tractor model fit (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	D26	(F7.4)	[0.06/78] Major axis diameter at the {mu}=26mag/arcsec^2^ r-band isophote (D26)	[ucd=phys.angSize]
+#Column	r_D26	(A4)	Reference indicating the origin of the DIAM measurement: SB26, SB25, or LEDA (D26_REF) (3)	[ucd=meta.ref;pos.frame]
+#Column	PA	(F6.2)	Galaxy position angle (measured east of north), as measured from the ellipse moments (see Section 3.2.3); equivalent to PA-LEDA if the ellipse moments could not be measured (PA)	[ucd=pos.posAng]
+#Column	b/a	(F7.4)	[0.06/1] Minor-to-major axis ratio, as measured from the ellipse moments; equivalent to b/a-LEDA if the ellipse moments could not be measured (BA)	[ucd=phys.size.axisRatio]
+#Column	SMASB24	(F8.4)	[0.1/733]? Semimajor axis length at the r-band 24mag/arcsec^2^ isophote (SMA_SB24)	[ucd=phys.angSize.smajAxis]
+#Column	e_SMASB24	(F7.4)	[0.004/6]? SMASB24 1{sigma} uncertainty (SMA_SB24_ERR)	[ucd=stat.error]
+#Column	SMASB25	(F8.4)	[0.19/702]? Semimajor axis length at the r-band 25mag/arcsec^2^ isophote (SMA_SB25)	[ucd=phys.angSize.smajAxis]
+#Column	e_SMASB25	(F7.4)	[0.009/7]? SMASB25 1{sigma} uncertainty (SMA_SB25_ERR)	[ucd=stat.error]
+#Column	SMASB26	(F8.4)	[1.9/828]? Semimajor axis length at the r-band 26mag/arcsec^2^ isophote (SMA_SB26)	[ucd=phys.angSize.smajAxis]
+#Column	e_SMASB26	(F7.4)	[0.01/12]? SMASB26 1{sigma} uncertainty (SMA_SB26_ERR)	[ucd=stat.error]
+#Column	gmagSB24	(F7.4)	[8.7/46]? Cumulative g-band brightness measured within SMASB24 (G_MAG_SB24)	[ucd=phot.mag;em.opt.B]
+#Column	e_gmagSB24	(F7.4)	[0.0002/2]? gmagSB24 1{sigma} uncertainty (G_MAG_SB24_ERR)	[ucd=stat.error]
+#Column	rmagSB24	(F7.4)	[8/28.5]? Cumulative r-band brightness measured within SMASB24 (R_MAG_SB24)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmagSB24	(F7.4)	[0.0001/3]? rmagSB24 1{sigma} uncertainty (R_MAG_SB24_ERR)	[ucd=stat.error]
+#Column	zmagSB24	(F7.4)	[7.4/43.4]? Cumulative z-band brightness measured within SMASB24 (Z_MAG_SB24)	[ucd=phot.mag;em.opt.I]
+#Column	e_zmagSB24	(F7.4)	[0.0002/74]? zmagSB24 1{sigma} uncertainty (Z_MAG_SB24_ERR)	[ucd=stat.error]
+#Column	gmagSB25	(F7.4)	[8.7/51.2]? Cumulative g-band brightness measured within SMASB25 (G_MAG_SB25)	[ucd=phot.mag;em.opt.B]
+#Column	e_gmagSB25	(F7.4)	[0.0002/16]? gmagSB25 1{sigma} uncertainty (G_MAG_SB25_ERR)	[ucd=stat.error]
+#Column	rmagSB25	(F7.4)	[8/27.3]? Cumulative r-band brightness measured within SMASB25 (R_MAG_SB25)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmagSB25	(F7.4)	[0.0001/5]? rmagSB25 1{sigma} uncertainty (R_MAG_SB25_ERR)	[ucd=stat.error]
+#Column	zmagSB25	(F7.4)	[7.6/49]? Cumulative z-band brightness measured within SMASB25 (Z_MAG_SB25)	[ucd=phot.mag;em.opt.I]
+#Column	e_zmagSB25	(F7.4)	[0.0001/9]? zmagSB25 1{sigma} uncertainty (Z_MAG_SB25_ERR)	[ucd=stat.error]
+#Column	gmagSB26	(F7.4)	[8.6/47.1]? Cumulative g-band brightness measured within SMASB26 (G_MAG_SB26)	[ucd=phot.mag;em.opt.B]
+#Column	e_gmagSB26	(F7.4)	[0.0002/28]? gmagSB26 1{sigma} uncertainty (G_MAG_SB26_ERR)	[ucd=stat.error]
+#Column	rmagSB26	(F7.4)	[8/24.5]? Cumulative r-band brightness measured within SMASB26 (R_MAG_SB26)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmagSB26	(F7.4)	[0.0001/7]? rmagSB26 1{sigma} uncertainty (R_MAG_SB26_ERR)	[ucd=stat.error]
+#Column	zmagSB26	(F7.4)	[7.6/23]? Cumulative z-band brightness measured within SMASB26 (Z_MAG_SB26)	[ucd=phot.mag;em.opt.I]
+#Column	e_zmagSB26	(F8.4)	[0.0001/133]? zmagSB26 1{sigma} uncertainty (Z_MAG_SB26_ERR)	[ucd=stat.error]
+#Column	Fit	(I2)	[0/32] Ellipse-fitting Bitmasks described in Table 3 (ELLIPSEBIT) (7)	[ucd=meta.code]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	NED	(A3)	NED column added by the CDS	[ucd=meta.ref.url]
+#Column	LEDA	(A4)	VizieR added column, not part of original data	[ucd=meta.ref.url]
+_RAJ2000	_DEJ2000	ID	Name	PGC	MType	z-LEDA	Ref	Group	Nm	RAJ2000	DEJ2000	D26	r_D26	PA	b/a	SMASB24	e_SMASB24	SMASB25	e_SMASB25	SMASB26	e_SMASB26	gmagSB24	e_gmagSB24	rmagSB24	e_rmagSB24	zmagSB24	e_zmagSB24	gmagSB25	e_gmagSB25	rmagSB25	e_rmagSB25	zmagSB25	e_zmagSB25	gmagSB26	e_gmagSB26	rmagSB26	e_rmagSB26	zmagSB26	e_zmagSB26	Fit	Simbad	NED	LEDA
+deg	deg	 	 	 	 	 	 	 	 	deg	deg	arcmin	 	deg	 	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	
+-------------	-------------	-------	-----------------------------	-------	---------	---------	-------------	-----------------------------	--	-----------	-----------	-------	----	------	-------	--------	-------	--------	-------	--------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	--------	--	------	---	----
+197.885734200	-00.608936500	 278670	PGC045785                    	  45785	S0       	  0.04188	LEDA-20181114	PGC1139156_GROUP             	 3	197.8857342	-00.6089365	 0.4095	SB26	149.51	 0.7347	  7.7608	 0.0355	 10.1267	 0.0953	 12.2849	 0.1314	17.4257	 0.0667	16.5725	 0.0613	15.9899	 0.0742	17.3483	 0.0618	16.4953	 0.0574	15.9208	 0.0693	17.3141	 0.0599	16.4658	 0.0559	15.8901	  0.0674	 0	Simbad	NED	LEDA
+197.887779000	-00.607252100	 694027	PGC1139156                   	1139156	Sab      	  0.04096	LEDA-20181114	PGC1139156_GROUP             	 3	197.8877790	-00.6072521	 1.1312	SB26	 82.71	 0.7356	 18.4320	 0.0735	 25.7760	 0.0758	 33.9350	 0.1849	15.5619	 0.0097	14.6582	 0.0108	14.0144	 0.0118	15.4704	 0.0090	14.5717	 0.0099	13.9292	 0.0109	15.4118	 0.0085	14.5171	 0.0094	13.8738	  0.0103	 0	Simbad	NED	LEDA
+197.884090900	-00.621219800	1428122	PGC1138789                   	1138789	Sc       	  0.04123	LEDA-20181114	PGC1139156_GROUP             	 3	197.8840909	-00.6212198	 0.5081	LEDA	 49.99	 0.5483	        	       	        	       	        	       	       	       	       	       	       	       	       	       	       	       	       	       	       	       	       	       	       	        	 2	Simbad	NED	LEDA
+

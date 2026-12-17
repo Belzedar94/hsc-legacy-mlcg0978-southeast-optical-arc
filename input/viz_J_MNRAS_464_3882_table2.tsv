@@ -1,0 +1,51 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T19:59:43 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T19:59:43	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F464%2F3882%2Ftable2&-c=197.902074+-0.632708&-c.rm=5	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=197.902074-00.632708,rm=5.	
+#Constraint -c.rm=5
+
+#RESOURCE=yCat_74643882
+#Name: J/MNRAS/464/3882
+#Title: Mergers and galaxy-galaxy interactions (Weston+, 2017)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/464/3882	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/464/3882	    IVOID of underlying data collection
+#INFO	creator=Weston M.E.	    First author or institution
+#INFO	cites=bibcode:2017MNRAS.464.3882W	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/464/3882	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.74643882	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-08-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_464_3882_table2:
+#Name: J/MNRAS/464/3882/table2
+#Title: Basic data for the primary and companion galaxies in visually-identified major interactions
+#Column	Name1	(a18)	Name of the primary galaxy (1)	[ucd=meta.id.part;meta.main]
+#Column	RA1	(A11)	Right ascension of the primary galaxy (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DE1	(A11)	Declination of the primary galaxy (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	logM*1	(F5.2)	Stellar mass for primary galaxy	[ucd=phys.mass]
+#Column	z1	(F6.3)	? Spectroscopic redshift for primary galaxy (2)	[ucd=src.redshift]
+#Column	r_z1	(A4)	Redshift reference (4)	[ucd=meta.ref;pos.frame]
+#Column	Type1	(A2)	Visual interaction type for primary galaxy (3)	[ucd=src.morph.type]
+#Column	Name2	(a18)	Name of the secondary galaxy (1)	[ucd=meta.id.part;meta.main]
+#Column	RA2	(A11)	Right ascension of the secondary galaxy (J2000)	[ucd=pos.eq.ra]
+#Column	DE2	(A11)	Declination of the secondary galaxy (J2000)	[ucd=pos.eq.dec]
+#Column	logM*2	(F5.2)	Stellar mass for secondary galaxy	[ucd=phys.mass]
+#Column	z2	(F6.3)	? Spectroscopic redshift for secondary galaxy (2)	[ucd=src.redshift]
+#Column	r_z2	(A2)	Redshift reference (4)	[ucd=meta.ref;pos.frame]
+Name1	RA1	DE1	logM*1	z1	r_z1	Type1	Name2	RA2	DE2	logM*2	z2	r_z2
+ 	"h:m:s"	"d:m:s"	[Msun]	 	 	 	 	"h:m:s"	"d:m:s"	[Msun]	 	
+------------------	-----------	-----------	-----	------	----	--	------------------	-----------	-----------	-----	------	--
+nyu78074          	13 11 33.07	-00 36 26.1	11.01	 0.041	 as 	I 	nyu78075          	13 11 32.58	-00 36 32.2	10.48	      	
+

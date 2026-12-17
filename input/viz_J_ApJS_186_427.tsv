@@ -1,0 +1,48 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T18:43:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T18:43:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F186%2F427&-c=197.901+-0.622&-c.rm=3.0&-out.max=120&-out.add=_RAJ%2C_DEJ	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=197.901000-00.622000,rm=3.	
+#Constraint -out.add=_RAJ,_DEJ
+
+#RESOURCE=yCat_21860427
+#Name: J/ApJS/186/427
+#Title: Detailed morphology of SDSS galaxies (Nair+, 2010)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/186/427	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/186/427	    IVOID of underlying data collection
+#INFO	creator=Nair P.B.	    First author or institution
+#INFO	cites=bibcode:2010ApJS..186..427N	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/186/427	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.21860427	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_186_427_table2:
+#Name: J/ApJS/186/427/table2
+#Title: T-Type classification schemes
+#Column	_RAJ2000	(F11.7)	Right ascension (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DEJ2000	(F11.7)	Declination (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+#Column	SDSS	(A20)	SDSS name (JHHMMSS.ss+DDMMSS.ss)	[ucd=meta.id;meta.main]
+#Column	zs	(F5.3)	Spectroscopic redshift	[ucd=src.redshift;pos.heliocentric]
+#Column	g'mag	(F6.3)	? SDSS g' band magnitude; extinction corrected	[ucd=phot.mag;em.opt.B]
+#Column	r'mag	(F6.3)	SDSS r' band magnitude; extinction corrected	[ucd=phot.mag;em.opt.R]
+#Column	log(M)	(F6.3)	? Log of the mass (Kauffmann et al., 2003MNRAS.341...33K)	[ucd=phys.mass]
+#Column	Age	(F6.3)	? Age (Kauffmann et al., 2003MNRAS.341...33K)	[ucd=time.age]
+#Column	b/a	(F6.3)	? Axis ratio	[ucd=phys.angSize;arith.ratio]
+#Column	sigma	(F7.3)	? SDSS velocity dispersion	[ucd=phys.veloc.dispersion]
+#Column	TT	(I2)	? T-Type classification using the modified RC3 classifiers	[ucd=src.morph.type]
+#Column	Sloan	(a5)	Display the online SDSS-DR19 data for the nearest object	[ucd=meta.ref.url]
+#Column	SimbadName	(A24)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	NED	(A3)	NED column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	position, derived from SDSS name (right ascension part)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F10.6)	position, derived from SDSS name (declination part)	[ucd=pos.eq.dec;meta.main]

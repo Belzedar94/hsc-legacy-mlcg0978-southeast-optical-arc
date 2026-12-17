@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/qu+ggmNx47hKCRMmvV0BWAYOfVg</id>
+  <title>arXiv Query: search_query=all:"SDSSCGB 00543" OR all:"SDSSCGB 543" OR all:"MLCG 0978" OR all:"MLCG 978" OR all:"LEDA 1139156" OR all:"PGC 1139156" OR all:"PGC 45785" OR all:"LEDA 45785" OR all:"PGC045785"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-12-17T18:37:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22SDSSCGB+00543%22+OR+(all:%22SDSSCGB+543%22+OR+(all:%22MLCG+0978%22+OR+(all:%22MLCG+978%22+OR+(all:%22LEDA+1139156%22+OR+(all:%22PGC+1139156%22+OR+(all:%22PGC+45785%22+OR+(all:%22LEDA+45785%22+OR+all:%22PGC045785%22)))))))&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

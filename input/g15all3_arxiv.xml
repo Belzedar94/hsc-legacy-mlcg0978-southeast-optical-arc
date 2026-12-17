@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3Uwi1kJUB+qeZQTI+Q974/vgftI</id>
+  <title>arXiv Query: search_query=all:"1237648720701685912" OR all:"1237648720701685913" OR all:"1237648720701685911" OR all:"SDSSCGB00543" OR all:"131132.3-0037" OR all:"131133.0-0036" OR all:"1139156" OR all:"J131132.30-003713.3" OR all:"J131132.22-003715.4"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-12-17T18:45:04Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%221237648720701685912%22+OR+(all:%221237648720701685913%22+OR+(all:%221237648720701685911%22+OR+(all:%22SDSSCGB00543%22+OR+(all:%22131132.3-0037%22+OR+(all:%22131133.0-0036%22+OR+(all:%221139156%22+OR+(all:%22J131132.30-003713.3%22+OR+all:%22J131132.22-003715.4%22)))))))&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XHt/H1iHIZ5WLXNDJkreta2UWPs</id>
+  <title>arXiv Query: search_query=all:"131132.31-003713" OR all:"131132.57-003632" OR all:"131133.06-003626" OR all:"13113217-0037150" OR all:"131132.1-003717" OR all:"131132.1-003716" OR all:"131133.1-003626" OR all:"J1311-0037"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-12-17T18:37:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22131132.31-003713%22+OR+(all:%22131132.57-003632%22+OR+(all:%22131133.06-003626%22+OR+(all:%2213113217-0037150%22+OR+(all:%22131132.1-003717%22+OR+(all:%22131132.1-003716%22+OR+(all:%22131133.1-003626%22+OR+all:%22J1311-0037%22))))))&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

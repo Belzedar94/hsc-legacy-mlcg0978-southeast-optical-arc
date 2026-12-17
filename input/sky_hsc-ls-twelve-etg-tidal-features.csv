@@ -1,0 +1,13 @@
+target,alias,ra_deg,dec_deg,z_spec,morph,feature,r_dual_r,mu_r_mag_arcsec2,psf_excess_hsc,psf_excess_ls,referee_verdict,notes
+PGC 007230,MCG-01-06-002,29.06324,-2.70526,0.02959,E,Collimated S stream + SSW umbrella (31-36 kpc),0.94,25.93,31.9,58.2,HOLDS,Isolated; 0 prior tidal hits
+PGC 007675,Mrk 1015,30.33742,-1.30316,0.03951,S0,NE umbrella fan + SW counter-shell (27-30.5 kpc),0.93,26.04,47.8,82.0,HOLDS,Isolated; 0 prior tidal hits across 27 SIMBAD refs
+PGC 3111069,LEDA 3111069,190.93784,-0.35735,0.04796,E,Double-sided N/NE & S/SW shells (32-37 kpc),0.96,27.09,26.7,11.7,HOLDS,Pair w/ 2MASS J12434522-0021161; Nair Int=0
+PGC 3092324,LEDA 3092324,175.51356,3.0047,0.04059,E1,3-4 interleaved concentric shells (31.3 kpc),0.8,26.46,56.4,98.0,HOLDS,Fossil/2-gal group FG 33; Nair Int=0
+PGC 029703,SDSS J101200.82+032111.0,153.00375,3.35459,0.04759,E,S umbrella plume + W shell edge (33-42 kpc),0.96,25.52,26.4,40.9,HOLDS,Compact group V1CG 491; Nair Int=2
+PGC 004487,Z 385-44,18.67529,2.53173,0.04415,S0-a,Double-sided E + W umbrella shells (38.2 kpc),0.87,27.37,30.9,48.4,HOLDS,Group S0; survives free-PA/e subtraction
+PGC 031976,2dFGRS TGN295Z089,160.89477,-0.93426,0.03871,E2,Concentric N/NW/E shell + satellite loop (29-30 kpc),0.82,26.97,32.3,69.7,HOLDS,8-member group Yang 1177; Nair Int=0
+UGC 01062,PGC 5540,22.24821,-0.56192,0.01823,S0-a,SW outer tidal loop + NE shell (19-20 kpc),0.9,27.18,22.0,35.0,HOLDS_CAVEATS,2-gal group RESOLVE 153; 0 flags in 4 catalogs
+PGC 027794,Z 35-39,145.78203,3.43003,0.024,E,N/NE outer shell arch + S plume (16-17.4 kpc),0.95,26.72,70.0,58.0,HOLDS_CAVEATS,Tempel Ngal=2 pair; Hood+18/Nair Int=0
+PGC 047593,CGCG 017-012,203.02326,1.59735,0.03144,S0-a,Double N+S umbrella arch + outer shell (21.8 kpc),0.75,27.12,28.0,34.0,HOLDS_CAVEATS,MSPM 01158 group; Nair Int=8 Warp prior flag
+UGC 05182,PGC 27753,145.60404,4.28318,0.02889,S0,180 deg concentric outer shell caustic (30.7 kpc),0.82,25.96,30.0,41.0,HOLDS_CAVEATS,"Merging pair SDSS J094224 (15.4"", dv=+112)"
+PGC 072399,MCG+00-60-047,356.78561,-0.61087,0.03733,E?,Collimated S stream + N plume (40.0 kpc),0.83,27.11,35.0,44.0,HOLDS_CAVEATS,GPair w/ active blue core; Kaviraj/Nair 0 tidal

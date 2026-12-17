@@ -1,0 +1,41 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-17T18:43:59 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-17T18:43:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F74A&-c=197.901+-0.622&-c.rm=3.0&-out.max=120&-out.add=_RAJ%2C_DEJ	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=197.901000-00.622000,rm=3.	
+#Constraint -out.add=_RAJ,_DEJ
+
+#RESOURCE=yCat_7074
+#Name: VII/74A
+#Title: Atlas of Peculiar Galaxies (Arp 1966)
+#INFO	ivoid=ivo://cds.vizier/vii/74a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/74a	    IVOID of underlying data collection
+#INFO	creator=Arp H.C.	    First author or institution
+#INFO	cites=bibcode:1966ApJS...14....1A	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=1966	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/74A	    Dataset landing page
+#INFO	publication_date=2013-03-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1970:	eq_FK4 B1970
+#Table	VII_74A_table2:
+#Name: VII/74A/table2
+#Title: Redshifts for galaxies ordered by RA
+#Column	_RAJ2000	(F8.4)	Right ascension (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DEJ2000	(F8.4)	Declination (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+#Column	RA1970	(A7)	Right Ascension 1970	[ucd=pos.eq.ra;meta.main]
+#Column	DE1970	(A6)	Declination 1970	[ucd=pos.eq.dec;meta.main]
+#Column	APG	(I3)	[1/338] Arp's number	[ucd=meta.id;meta.main]
+#Column	Name	(a16)	Designation	[ucd=meta.id]
+#Column	Redshifts	(a45)	Values of the redshift with references detailed below	[ucd=meta.ref;src.redshift]
+#Column	_RA.icrs	(A10)	Right ascension (ICRS) (computed by VizieR, not part of the original data)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(A9)	Declination (ICRS) (computed by VizieR, not part of the original data)	[ucd=pos.eq.dec]

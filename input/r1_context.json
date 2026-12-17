@@ -1,0 +1,308 @@
+{
+  "PS1": {
+    "at_least_target": 0,
+    "bands": "gri",
+    "contrast_nmgy_arcsec2": [
+      0.0043,
+      0.009,
+      0.0206
+    ],
+    "controls": 113,
+    "cutout_center_icrs_deg": [
+      197.902074,
+      -0.632708
+    ],
+    "cutout_pixels": 1152,
+    "index": "external_ps1_stacks.txt",
+    "local_sd_gri": [
+      0.71,
+      1.59,
+      4.17
+    ],
+    "normalization": "Divide by exposure time, 10 for the 25 mag zero point, and pixel area in arcsec^2.",
+    "skycell": "1281.080",
+    "test": "i",
+    "v2_retrievals": [
+      {
+        "accessed": "2026-12-17T20:03:57Z",
+        "bytes": 5328000,
+        "filename": "ps1_g.fits",
+        "header": {
+          "EXPTIME": "810.0"
+        },
+        "sha256": "0b8716deb168174860dc1a0a3faf2d657d636c27877193dfe6bf8c7a0ff81317",
+        "shape": [
+          1152,
+          1152
+        ],
+        "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=197.902074&dec=-0.632708&size=1152&format=fits&red=/rings.v3.skycell/1281/080/rings.v3.skycell.1281.080.stk.g.unconv.fits"
+      },
+      {
+        "accessed": "2026-12-17T20:04:08Z",
+        "bytes": 5328000,
+        "filename": "ps1_i.fits",
+        "header": {
+          "EXPTIME": "855.0"
+        },
+        "sha256": "b482751ace387ec455f462d42251a3b510d1eef7bdc2844b4b0cdcc791d2a1a0",
+        "shape": [
+          1152,
+          1152
+        ],
+        "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=197.902074&dec=-0.632708&size=1152&format=fits&red=/rings.v3.skycell/1281/080/rings.v3.skycell.1281.080.stk.i.unconv.fits"
+      },
+      {
+        "accessed": "2026-12-17T20:04:05Z",
+        "bytes": 5328000,
+        "filename": "ps1_r.fits",
+        "header": {
+          "EXPTIME": "704.0"
+        },
+        "sha256": "ff37152099f1aa17eb53b272367be7bc904fa4176013a4b646b0b6be83bec677",
+        "shape": [
+          1152,
+          1152
+        ],
+        "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=197.902074&dec=-0.632708&size=1152&format=fits&red=/rings.v3.skycell/1281/080/rings.v3.skycell.1281.080.stk.r.unconv.fits"
+      }
+    ]
+  },
+  "SDSS_DR17": {
+    "at_least_target": 0,
+    "bands": "gri",
+    "camcol": 2,
+    "controls": 132,
+    "frame_root": "https://data.sdss.org/sas/dr17/eboss/photoObj/frames/301/",
+    "local_sd": 3.31,
+    "mean_image_contrast_nmgy_arcsec2": [
+      0.0097,
+      0.0066,
+      0.0135
+    ],
+    "normalization": "Nanomaggies per pixel. Convert to surface flux and average available frames at each position. The last field alone covers only seven eligible sectors.",
+    "run_field": [
+      [
+        745,
+        261
+      ],
+      [
+        752,
+        363
+      ],
+      [
+        756,
+        548
+      ]
+    ],
+    "test": "(g+r)/2 of band medians, distinct from the median of sector (g+r)/2 used for the grz score.",
+    "v2_retrievals": [
+      {
+        "accessed": "2026-12-17T20:02:44Z",
+        "bytes": 3130583,
+        "filename": "frame-g-000745-2-0261.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "20/03/99",
+          "EXPTIME": "53.886976",
+          "FIELD": "NA",
+          "FILTER": "g",
+          "RUN": "745"
+        },
+        "sha256": "39d0a0b5ce6cdccb39b62dab62488701a1cfdf21fc27fede5b56042efc1b4f20",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://data.sdss.org/sas/dr17/eboss/photoObj/frames/301/745/2/frame-g-000745-2-0261.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:03:15Z",
+        "bytes": 2953883,
+        "filename": "frame-g-000752-2-0363.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "21/03/99",
+          "EXPTIME": "53.907456",
+          "FIELD": "NA",
+          "FILTER": "g",
+          "RUN": "752"
+        },
+        "sha256": "8d91c866a5278324d458696a8d1eb1779342b3fa4986b2538b1b61c7b38a0677",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/752/2/frame-g-000752-2-0363.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:03:53Z",
+        "bytes": 2968910,
+        "filename": "frame-g-000756-2-0548.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "22/03/99",
+          "EXPTIME": "53.911552",
+          "FIELD": "NA",
+          "FILTER": "g",
+          "RUN": "756"
+        },
+        "sha256": "71c384f0d8af57f7f12d16a8dc64f4fc2b26385700e27f82156129ad611aec0c",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/756/2/frame-g-000756-2-0548.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:03:13Z",
+        "bytes": 4175612,
+        "filename": "frame-i-000745-2-0261.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "20/03/99",
+          "EXPTIME": "53.886976",
+          "FIELD": "NA",
+          "FILTER": "i",
+          "RUN": "745"
+        },
+        "sha256": "e485896896f79cf228ab82701d7bb31a9ed8c75287ee4f6181c0c19489fd525d",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://data.sdss.org/sas/dr17/eboss/photoObj/frames/301/745/2/frame-i-000745-2-0261.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:03:41Z",
+        "bytes": 3873178,
+        "filename": "frame-i-000752-2-0363.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "21/03/99",
+          "EXPTIME": "53.907456",
+          "FIELD": "NA",
+          "FILTER": "i",
+          "RUN": "752"
+        },
+        "sha256": "fb444a6186e6db07d5f34fb09f310018cc105646cb59c02e616b312299e2ba58",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/752/2/frame-i-000752-2-0363.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:04:08Z",
+        "bytes": 3884639,
+        "filename": "frame-i-000756-2-0548.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "22/03/99",
+          "EXPTIME": "53.911552",
+          "FIELD": "NA",
+          "FILTER": "i",
+          "RUN": "756"
+        },
+        "sha256": "2ece2b3ea552539675f9d2953bda451e1668390f8dc858f22ea492a645437df9",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/756/2/frame-i-000756-2-0548.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:02:48Z",
+        "bytes": 3394488,
+        "filename": "frame-r-000745-2-0261.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "20/03/99",
+          "EXPTIME": "53.886976",
+          "FIELD": "NA",
+          "FILTER": "r",
+          "RUN": "745"
+        },
+        "sha256": "6c88dc9b16a398b4fe36694c622441cfced7f14eeb55b94e921153b0a9a7a880",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://data.sdss.org/sas/dr17/eboss/photoObj/frames/301/745/2/frame-r-000745-2-0261.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:03:30Z",
+        "bytes": 3141445,
+        "filename": "frame-r-000752-2-0363.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "21/03/99",
+          "EXPTIME": "53.907456",
+          "FIELD": "NA",
+          "FILTER": "r",
+          "RUN": "752"
+        },
+        "sha256": "6301e8ee87ff75674b477073542728d940a3960992c025c5631a70072a77c52e",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/752/2/frame-r-000752-2-0363.fits.bz2"
+      },
+      {
+        "accessed": "2026-12-17T20:04:01Z",
+        "bytes": 3121821,
+        "filename": "frame-r-000756-2-0548.fits.bz2",
+        "header": {
+          "CAMCOL": "2",
+          "DATE-OBS": "22/03/99",
+          "EXPTIME": "53.911552",
+          "FIELD": "NA",
+          "FILTER": "r",
+          "RUN": "756"
+        },
+        "sha256": "3301120b885f1017c350fb19328ffb759687fa37459becb5757ac553b3983dc8",
+        "shape": [
+          1489,
+          2048
+        ],
+        "url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/756/2/frame-r-000756-2-0548.fits.bz2"
+      }
+    ]
+  },
+  "imaging_scope": "Published archive products checked for provenance in v2. Numerical comparisons below are from R1. The PS1 and SDSS DR17 images are not distributed or remeasured by the offline verifier. File hashes are for fresh v2 retrievals only. The R1 report does not give image digests for these two checks.",
+  "method": "Fixed template and optical mask. Reproject intensity bilinearly and flags by nearest neighbour. Use the covered subset of original controls with at least eight usable sectors. Ratios use target minus local median divided by control SD. Counts are controls at least as high as target. No new search trials.",
+  "priority": {
+    "dr5_caption": "PGC1138789-PGC045785-PGC1139156",
+    "dr5_gallery": "https://www.legacysurvey.org/dr5/gallery/",
+    "dr5_png": "pgc1138789-pgc045785-pgc1139156.png",
+    "original_ledger": "priority.json",
+    "prior_interaction": "Weston et al. (2017), MNRAS 464, 3882, Table 2, Type I northern pair.",
+    "skydex": {
+      "historical_csv_outside_hunt": "euclid-dr1-four-ring-and-shell-galaxies",
+      "hunt": "extragalactic-tidal-features",
+      "hunt_entries": [
+        "hsc-ls-twelve-etg-tidal-features",
+        "euclid-dr1-four-etg-tidal-shells",
+        "euclid-dr1-seven-extragalactic-tidal-features",
+        "roman-nearby-galaxy-tidal-features-limits"
+      ],
+      "main": "faf02e9196d6e7ea1b2c75dd4e58ae6ff8329340",
+      "open_prs": 167,
+      "open_set_sha256": "0fa13d78dda501f8d00c609898799bd600fc53e8fcbd9c4dd5cd76a5e390c092"
+    },
+    "supplementary_identifiers": [
+      "PGC1138789",
+      "SGA 1428122",
+      "PGC1139156_GROUP",
+      "PGC1139156",
+      "PGC045785",
+      "nyu78074",
+      "nyu78075"
+    ],
+    "unit": "Only the 103.32 arcsec masked southeast optical track"
+  },
+  "report": "ASTRA_AUDIT_MLCG0978_ARC_R1.md",
+  "report_date_utc": "2026-12-17",
+  "report_sha256": "f004a323ed463fb99088d9e22f0a4c5ad29fd022c1b196ef873cb16b396410f8",
+  "scope": "Private R1 sections 1, 3 and 4. The diffuse light has no direct redshift. Tidal association with MLCG 0978 remains conditional."
+}

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/IItyPSUSqDFFfpSg/N8ic6sYsVs</id>
+  <title>arXiv Query: search_query=all:"131133.05-003626" OR all:"131132.0-003718" OR all:"MLCG0978" OR all:"131132.31-003713.5" OR all:"J131133.06-003626.1" OR all:"3687413011994055424" OR all:"3687413011993765760" OR all:"8ZW 258" OR all:"PGC 045785"&amp;id_list=&amp;start=0&amp;max_results=25</title>
+  <updated>2026-12-17T18:45:36Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22131133.05-003626%22+OR+(all:%22131132.0-003718%22+OR+(all:%22MLCG0978%22+OR+(all:%22131132.31-003713.5%22+OR+(all:%22J131133.06-003626.1%22+OR+(all:%223687413011994055424%22+OR+(all:%223687413011993765760%22+OR+(all:%228ZW+258%22+OR+all:%22PGC+045785%22)))))))&amp;start=0&amp;max_results=25&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>25</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

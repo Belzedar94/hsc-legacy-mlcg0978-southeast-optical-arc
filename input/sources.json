@@ -1,0 +1,615 @@
+{
+  "Desmons.fits": {
+    "accessed": "2026-12-17T18:30:29Z",
+    "content_type": "application/octet-stream, application/octet-stream",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records/15022908/files/Desmons_HSC_SSP_TF_Classifications.fits/content"
+    },
+    "sha256": "38411709cfd75061aed21144ed046697a8315c4cb4c9445454a4b7acee122bc1",
+    "size": 3859200
+  },
+  "desi.csv": {
+    "accessed": "2026-12-17T18:38:12Z",
+    "content_type": "text/csv; header=present",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select targetid,mean_fiber_ra as ra,mean_fiber_dec as dec,z,zerr,zwarn,deltachi2,spectype,survey,program from desi_dr1.zpix where mean_fiber_ra between 197.850 and 197.950 and mean_fiber_dec between -0.669 and -0.589",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://datalab.noirlab.edu/tap/sync"
+    },
+    "sha256": "fd7123eafaac9c085ceb86a4a959898b3050d002fb5ee9236df5905be860be95",
+    "size": 5028
+  },
+  "dust2.xml": {
+    "accessed": "2026-12-17T18:39:46Z",
+    "content_type": "text/xml",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "locstr": "197.90267 -0.62760 equ J2000",
+        "regSize": "2.0"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/DUST/nph-dust"
+    },
+    "sha256": "6227478517f839e82f8946ed94875be367889f5e77e77a6f54b92723353169ea",
+    "size": 2701
+  },
+  "external_legacy_i.fits": {
+    "accessed": "2026-12-17T19:57:33Z",
+    "content_type": "image/fits",
+    "last_modified": "Thu, 17 Dec 2026 19:55:05 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?layer=ls-dr10&ra=197.9026656&dec=-0.6276046&pixscale=0.262&size=1360&bands=i"
+    },
+    "scope": "External Legacy DR10 i colour diagnostic only. Outside the original grz seal, mask, score and injection.",
+    "sha256": "1233056599cf31056aaf0714ce7352c57d13653947be337d81cf83cb09ba104d",
+    "size": 7401600
+  },
+  "external_ps1_stacks.txt": {
+    "accessed": "2026-12-17T19:59:50Z",
+    "content_type": "text/plain",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://ps1images.stsci.edu/cgi-bin/ps1filenames.py?ra=197.902074&dec=-0.632708&filters=gri&type=stack"
+    },
+    "scope": "Stack identifiers only. R1 PS1 and SDSS imaging results are external to the replay.",
+    "sha256": "bc0159c91883b6abc851c4c27e41621a83591669f39d4b64231a5a13ab4006fe",
+    "size": 540
+  },
+  "field_refs_all.csv": {
+    "accessed": "2026-12-17T18:35:09Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,r.bibcode,r.title from basic as b JOIN has_ref as h ON h.oidref=b.oid JOIN ref as r ON r.oidbib=h.oidbibref WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',197.88461000,-0.62038238,0.02083333))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "96d13c078ec88c4fa05ddd2d70e9cc02c4333697a85bae0af955b32ad33f5d1e",
+    "size": 4250
+  },
+  "field_sdss_spec.fits": {
+    "accessed": "2026-12-17T18:38:24Z",
+    "content_type": "application/octet-stream",
+    "last_modified": "Wed, 09 May 2012 23:35:23 GMT",
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://dr18.sdss.org/sas/dr18/spectro/sdss/redux/26/spectra/lite/0295/spec-0295-51985-0276.fits"
+    },
+    "sha256": "adb7af71771910e10ca9c550bb36407505240d24d93fe0d7070bfea4f0395a3e",
+    "size": 172800
+  },
+  "field_simbad.csv": {
+    "accessed": "2026-12-17T18:33:10Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,b.ra,b.dec,b.otype,b.rvz_redshift,b.nbref,i.ids from basic as b JOIN ids as i ON i.oidref=b.oid WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',197.88461000,-0.62038238,0.01944444))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "f7c8402cc4fc7f314e8dc285b65d7fd4e95c6621fcf55c6255c1e7c727eda807",
+    "size": 1233
+  },
+  "g15all0_arxiv.xml": {
+    "accessed": "2026-12-17T18:37:07Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 25,
+        "search_query": "all:\"SDSSCGB 00543\" OR all:\"SDSSCGB 543\" OR all:\"MLCG 0978\" OR all:\"MLCG 978\" OR all:\"LEDA 1139156\" OR all:\"PGC 1139156\" OR all:\"PGC 45785\" OR all:\"LEDA 45785\" OR all:\"PGC045785\""
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "2041d38ea1c0bd300e803ba9cc9fb54358ff79cbeaf13671e101db90c8f91ffe",
+    "size": 1080
+  },
+  "g15all0_zenodo.json": {
+    "accessed": "2026-12-17T18:37:06Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"SDSSCGB 00543\" OR \"SDSSCGB 543\" OR \"MLCG 0978\" OR \"MLCG 978\" OR \"LEDA 1139156\" OR \"PGC 1139156\" OR \"PGC 45785\" OR \"LEDA 45785\" OR \"PGC045785\"",
+        "size": 25
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "c5189400d74a1a5cb15c6847353e846d46fdfe525a09c0b0c1229d74d83abcb3",
+    "size": 604
+  },
+  "g15all1_arxiv.xml": {
+    "accessed": "2026-12-17T18:37:19Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 25,
+        "search_query": "all:\"VIII Zw 258\" OR all:\"ZW VIII 258\" OR all:\"13113304-0036260\" OR all:\"TGN329Z038\" OR all:\"131132-003710\" OR all:\"131132.3-003713\" OR all:\"131132.06-003718\" OR all:\"131132.30-003713\""
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "7fb5a74134ee2e47367ca6b8d42ec3a25e06865be1e7d3e61878ad09bf5cda15",
+    "size": 1086
+  },
+  "g15all1_zenodo.json": {
+    "accessed": "2026-12-17T18:37:18Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"VIII Zw 258\" OR \"ZW VIII 258\" OR \"13113304-0036260\" OR \"TGN329Z038\" OR \"131132-003710\" OR \"131132.3-003713\" OR \"131132.06-003718\" OR \"131132.30-003713\"",
+        "size": 25
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "d5cb35fef3def4de52322c35c597ac40e053d03fefadcfda529107ea355d4635",
+    "size": 610
+  },
+  "g15all2_arxiv.xml": {
+    "accessed": "2026-12-17T18:37:42Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 25,
+        "search_query": "all:\"131132.31-003713\" OR all:\"131132.57-003632\" OR all:\"131133.06-003626\" OR all:\"13113217-0037150\" OR all:\"131132.1-003717\" OR all:\"131132.1-003716\" OR all:\"131133.1-003626\" OR all:\"J1311-0037\""
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "99cea2559095724068b8ecb443057bcba736e187f7f9d548487d3c9b85715efc",
+    "size": 1108
+  },
+  "g15all2_zenodo.json": {
+    "accessed": "2026-12-17T18:37:41Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "\"131132.31-003713\" OR \"131132.57-003632\" OR \"131133.06-003626\" OR \"13113217-0037150\" OR \"131132.1-003717\" OR \"131132.1-003716\" OR \"131133.1-003626\" OR \"J1311-0037\"",
+        "size": 25
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "ea68ff3970c0cb107c697ba7bcb91c637473ff5d70dc2dcbfbb5f9c30e257348",
+    "size": 621
+  },
+  "g15all3_arxiv.xml": {
+    "accessed": "2026-12-17T18:45:04Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 25,
+        "search_query": "all:\"1237648720701685912\" OR all:\"1237648720701685913\" OR all:\"1237648720701685911\" OR all:\"SDSSCGB00543\" OR all:\"131132.3-0037\" OR all:\"131133.0-0036\" OR all:\"1139156\" OR all:\"J131132.30-003713.3\" OR all:\"J131132.22-003715.4\""
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "e014442eace94c040ba8021661757248f052fcc9668c5e1086378f7243546bca",
+    "size": 1176
+  },
+  "g15all3_zenodo.json": {
+    "accessed": "2026-12-17T18:46:09Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "metadata.title:\"1237648720701685912\" OR metadata.description:\"1237648720701685912\" OR metadata.title:\"1237648720701685913\" OR metadata.description:\"1237648720701685913\" OR metadata.title:\"1237648720701685911\" OR metadata.description:\"1237648720701685911\" OR metadata.title:\"SDSSCGB00543\" OR metadata.description:\"SDSSCGB00543\" OR metadata.title:\"131132.3-0037\" OR metadata.description:\"131132.3-0037\" OR metadata.title:\"131133.0-0036\" OR metadata.description:\"131133.0-0036\" OR metadata.title:\"1139156\" OR metadata.description:\"1139156\" OR metadata.title:\"J131132.30-003713.3\" OR metadata.description:\"J131132.30-003713.3\" OR metadata.title:\"J131132.22-003715.4\" OR metadata.description:\"J131132.22-003715.4\"",
+        "size": 15
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "493335579d10a3e3de990a60a53a4134039f94090613a38e6e1231cf3ccc7108",
+    "size": 1206
+  },
+  "g15all4_arxiv.xml": {
+    "accessed": "2026-12-17T18:45:36Z",
+    "content_type": "application/atom+xml; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "max_results": 25,
+        "search_query": "all:\"131133.05-003626\" OR all:\"131132.0-003718\" OR all:\"MLCG0978\" OR all:\"131132.31-003713.5\" OR all:\"J131133.06-003626.1\" OR all:\"3687413011994055424\" OR all:\"3687413011993765760\" OR all:\"8ZW 258\" OR all:\"PGC 045785\""
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://export.arxiv.org/api/query"
+    },
+    "sha256": "6296b5ac4922875d0ca514c9a6d4b100be09a8e09911f5081d771b5bab0cd0c8",
+    "size": 1158
+  },
+  "g15all4_zenodo.json": {
+    "accessed": "2026-12-17T18:47:47Z",
+    "content_type": "application/json",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "q": "metadata.title:(\"131133.05-003626\" OR \"131132.0-003718\" OR \"MLCG0978\" OR \"131132.31-003713.5\" OR \"J131133.06-003626.1\" OR \"3687413011994055424\" OR \"3687413011993765760\" OR \"8ZW 258\" OR \"PGC 045785\")",
+        "size": "5"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://zenodo.org/api/records"
+    },
+    "sha256": "b14826b9bf1d716cd8e1d879de8c192a327431a00291195d1b51983967bbdae6",
+    "size": 659
+  },
+  "hsc.fits": {
+    "accessed": "2026-12-17T18:36:56Z",
+    "content_type": "image/fits",
+    "last_modified": "Thu, 17 Dec 2026 18:36:51 GMT",
+    "request": {
+      "get": {
+        "bands": "grz",
+        "dec": "-0.6276046",
+        "layer": "hsc-dr3",
+        "pixscale": 0.262,
+        "ra": "197.9026656",
+        "size": 1360
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout"
+    },
+    "sha256": "a275a1dbed2ca0b699da0f7d18dceb55aea118243af6d16a80adba1b9bdcf7f5",
+    "size": 22199040
+  },
+  "legacy.fits": {
+    "accessed": "2026-12-17T18:37:03Z",
+    "content_type": "image/fits",
+    "last_modified": "Thu, 17 Dec 2026 18:37:01 GMT",
+    "request": {
+      "get": {
+        "bands": "grz",
+        "dec": "-0.6276046",
+        "layer": "ls-dr10",
+        "pixscale": 0.262,
+        "ra": "197.9026656",
+        "size": 1360
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout"
+    },
+    "sha256": "e9530bbf1a672635b350eccd378fefb590b990a7e108aa0138a87a3d93a58ff7",
+    "size": 22199040
+  },
+  "ls.csv": {
+    "accessed": "2026-12-17T18:35:21Z",
+    "content_type": "text/csv; header=present",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select ra,dec,type,shape_r,shape_e1,shape_e2,flux_g,flux_r,flux_z,ref_cat,ref_id from ls_dr10.tractor where ra between 197.816548245445 and 198.02211619899947 and dec between -0.7320490466666666 and -0.5264934911111111 and flux_r>0.6",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://datalab.noirlab.edu/tap/sync"
+    },
+    "sha256": "3e88263c30ae2f62389ba762a990c3e30f6e62a0253b5f1171966839463cac5f",
+    "size": 115067
+  },
+  "ned.csv": {
+    "accessed": "2026-12-17T18:38:54Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "SELECT TOP 600 objid,prefname,ra,dec,z,prefphytype,z_bibcode FROM objdir WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',197.90500000,-0.63100000,0.04194444))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://ned.ipac.caltech.edu/tap/sync"
+    },
+    "sha256": "76d2fa49765ca4ed5008a423dc0075d99b580f627c061aa47d9c9e9281960d06",
+    "size": 10508
+  },
+  "pgc1138789-pgc045785-pgc1139156.png": {
+    "accessed": "2026-12-17T19:59:49Z",
+    "content_type": "image/png",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr5/gallery/png/pgc1138789-pgc045785-pgc1139156.png"
+    },
+    "scope": "Public Legacy DR5 gallery image. Prior context only.",
+    "sha256": "669ba3043989332452c6f1874a1970a9af38e4adbbbf7b8e8512c65fe6bf33dc",
+    "size": 480275
+  },
+  "sdss.csv": {
+    "accessed": "2026-12-17T18:35:14Z",
+    "content_type": "text/csv; header=present",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select specobjid,ra,dec,z,zerr,zwarning,class,subclass,plate,mjd,fiberid from sdss_dr17.specobj where ra between 197.816548245445 and 198.02211619899947 and dec between -0.7320490466666666 and -0.5264934911111111",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://datalab.noirlab.edu/tap/sync"
+    },
+    "sha256": "a608a92a6f4abf4f438e1471e46c17c1934b0eece16ccef83259b95da8e62cd1",
+    "size": 2394
+  },
+  "selection.csv": {
+    "accessed": "2026-12-17T18:28:54Z",
+    "content_type": "text/plain",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "cmd": "SELECT TOP 190 s.ra,s.dec,s.specObjID,s.z as red,s.zErr as ez,s.plate,s.mjd,s.fiberID,s.snMedian as sn,i.lick_hd_a as hd,i.lick_hd_a_err as e_hd,i.d4000_n as dn,l.h_alpha_eqw as ha,l.h_alpha_flux as haf,l.h_alpha_flux_err as e_ha,p.petroR50_r as re,p.petroR90_r as r90,p.fracDeV_r as dev,p.dered_r as mag,p.dered_g-p.dered_r as col FROM SpecObj as s JOIN galSpecIndx as i ON i.specObjID=s.specObjID JOIN galSpecLine as l ON l.specObjID=s.specObjID JOIN PhotoObj AS p ON p.objid=s.bestObjID WHERE s.z between 0.008 and 0.078 and s.zWarning=0 and s.class='GALAXY' and s.snMedian>=10 and i.lick_hd_a>4.0 and i.lick_hd_a_err between 0.001 and 1.5 and l.h_alpha_eqw between -6 and 8 and p.petroR50_r>1.8 and p.dered_r between 12.7 and 17.4 and ((s.ra between 127 and 227 and s.dec between -3 and 6) OR (s.ra between 188 and 230 and s.dec between 41 and 46) OR (s.ra between 198 and 250 and s.dec between 39 and 45) OR (s.ra between 330 and 360 and s.dec between -5 and 4) OR (s.ra between 0 and 44 and s.dec between -6 and 5) OR (s.ra between 29 and 41 and s.dec between -7 and -3) OR (s.ra between 145 and 153 and s.dec between 0.3 and 4) OR (s.ra between 235 and 250 and s.dec between 41 and 45) OR (s.ra between 245 and 257 and s.dec between 39 and 44)) ORDER BY i.lick_hd_a DESC",
+        "format": "csv"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch"
+    },
+    "sha256": "63553f3de57ff47281532390cd096938c487c4fc174b94a962771f8fc8f3a896",
+    "size": 9828
+  },
+  "simbad.csv": {
+    "accessed": "2026-12-17T18:35:02Z",
+    "content_type": "text/csv;charset=UTF-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select b.oid,b.main_id,b.ra,b.dec,b.otype,b.rvz_redshift,b.nbref,i.ids from basic as b JOIN ids as i ON i.oidref=b.oid WHERE 1=CONTAINS(POINT('ICRS',b.ra,b.dec),CIRCLE('ICRS',197.91933222,-0.62927127,0.10277778))",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://simbad.idia.ac.za/simbad/sim-tap/sync"
+    },
+    "sha256": "17799a0d556d733bc718e3ae5a6bb883292cf85f6f7726f4fc6dc14323c268e8",
+    "size": 4878
+  },
+  "sky_euclid-dr1-four-etg-tidal-shells.csv": {
+    "accessed": "2026-12-17T18:43:55Z",
+    "content_type": "text/plain; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://raw.githubusercontent.com/macrogrants/skydex/8b953d7fced82e555e2881c5e97b4a341c828f58/findings/code/euclid-dr1-four-etg-tidal-shells/catalog.csv"
+    },
+    "sha256": "054d473df4f7997b9758d3cd7fe8fee1fa243af63ac773e5ed03c85cfd4be8d1",
+    "size": 1667
+  },
+  "sky_euclid-dr1-four-ring-and-shell-galaxies.csv": {
+    "accessed": "2026-12-17T18:43:55Z",
+    "content_type": "text/plain; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://raw.githubusercontent.com/macrogrants/skydex/8b953d7fced82e555e2881c5e97b4a341c828f58/findings/code/euclid-dr1-four-ring-and-shell-galaxies/catalog.csv"
+    },
+    "sha256": "4c71a64249128b8360f436b8e3a996072635db87adf5867350ae06d4657730f4",
+    "size": 2367
+  },
+  "sky_euclid-dr1-seven-extragalactic-tidal-features.csv": {
+    "accessed": "2026-12-17T18:43:56Z",
+    "content_type": "text/plain; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://raw.githubusercontent.com/macrogrants/skydex/8b953d7fced82e555e2881c5e97b4a341c828f58/findings/code/euclid-dr1-seven-extragalactic-tidal-features/catalog.csv"
+    },
+    "sha256": "f183be1c02a6d4343e3bd83b9b69d3f917087a31c9fa5eb1a9cfcee2a894e122",
+    "size": 2051
+  },
+  "sky_hsc-ls-twelve-etg-tidal-features.csv": {
+    "accessed": "2026-12-17T18:43:56Z",
+    "content_type": "text/plain; charset=utf-8",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": null,
+      "url": "https://raw.githubusercontent.com/macrogrants/skydex/8b953d7fced82e555e2881c5e97b4a341c828f58/findings/code/hsc-ls-twelve-etg-tidal-features/catalog.csv"
+    },
+    "sha256": "f39f2cbe31e90ee904257f320c07080ce6bb08952a41e0808b6d90512bfa8145",
+    "size": 2181
+  },
+  "stars.csv": {
+    "accessed": "2026-12-17T18:35:10Z",
+    "content_type": "text/csv",
+    "last_modified": null,
+    "request": {
+      "get": null,
+      "headers": null,
+      "post": {
+        "FORMAT": "csv",
+        "LANG": "ADQL",
+        "MAXREC": "100000",
+        "QUERY": "select source_id,ra,dec,phot_g_mean_mag as g,bp_rp,parallax,parallax_error,pmra,pmdec,ruwe from gaiadr4.gaia_source where 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',197.91933222,-0.62927127,0.08333333)) and phot_g_mean_mag < 20.7",
+        "REQUEST": "doQuery"
+      },
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+    },
+    "sha256": "166e768e661b2580d86c981f89b8591bdb24999becd9faa1c83263de9d9fb12c",
+    "size": 11527
+  },
+  "viz_J_ApJS_186_427.tsv": {
+    "accessed": "2026-12-17T18:43:59Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "197.901 -0.622",
+        "-c.rm": "3.0",
+        "-out.add": "_RAJ,_DEJ",
+        "-out.max": "120",
+        "-source": "J/ApJS/186/427"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "254579ef1370f8f6906fc5bcfa273066b63981a594e7cbedf2d7b8f690685ff7",
+    "size": 3467
+  },
+  "viz_J_ApJS_225_23.tsv": {
+    "accessed": "2026-12-17T18:44:01Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "197.901 -0.622",
+        "-c.rm": "3.0",
+        "-out.add": "_RAJ,_DEJ",
+        "-out.max": "120",
+        "-source": "J/ApJS/225/23"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "9b8b664b3c4c4a69fc8dd6901f69100ff652068c2f61d5305c4bf760d4460300",
+    "size": 13025
+  },
+  "viz_J_ApJS_269_3.tsv": {
+    "accessed": "2026-12-17T19:58:24Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "197.902074 -0.632708",
+        "-c.rm": "5",
+        "-out.add": "_RAJ,_DEJ",
+        "-out.max": "120",
+        "-source": "J/ApJS/269/3"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "2b4e0f5029ff60f7f2513615f2ab95e788401d14dbd8cac518edc5ba3d6825f8",
+    "size": 9316
+  },
+  "viz_J_MNRAS_464_3882_table2.tsv": {
+    "accessed": "2026-12-17T19:59:45Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "197.902074 -0.632708",
+        "-c.rm": "5",
+        "-source": "J/MNRAS/464/3882/table2"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "e10a5208691563749c2f1cecbc1ae3dc6cdadf3fc7f97c6b6d39963caa9339ea",
+    "size": 3223
+  },
+  "viz_VII_74A.tsv": {
+    "accessed": "2026-12-17T18:44:00Z",
+    "content_type": "text/tab-separated-values",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "-c": "197.901 -0.622",
+        "-c.rm": "3.0",
+        "-out.add": "_RAJ,_DEJ",
+        "-out.max": "120",
+        "-source": "VII/74A"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+    },
+    "sha256": "fc7b630f7fe47264168fd3bb9446a09579c421022239f3e8479de85567722fff",
+    "size": 2721
+  },
+  "w3.fits.gz": {
+    "accessed": "2026-12-17T18:39:47Z",
+    "content_type": "application/gzip",
+    "last_modified": null,
+    "request": {
+      "get": {
+        "center": "197.90267,-0.6276",
+        "size": "0.14deg"
+      },
+      "headers": null,
+      "post": null,
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1981/1981p000_ac51/1981p000_ac51-w3-int-3.fits"
+    },
+    "sha256": "1a20a676d89ccba961dc2088865c9f0777a29e92d10e6bdf8deaccc64551bee7",
+    "size": 342563
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "comparison": "submitted == coldA == coldB",
+  "end": "2026-12-17T20:08:52Z",
+  "environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "initial_entries": [
+    "input",
+    "verify_offline.py"
+  ],
+  "inputs_sha256": "02b350325de599b62fda8e7c2cf1073cd4c62d6eb20a0cf57e5c3ef71e363049",
+  "matched_files": 9,
+  "method": "Fresh per-run working directory and separate empty temp, Matplotlib and XDG directories. Compared complete file sets, SHA-256 and actual bytes to the submitted replay before cleanup.",
+  "outputs_identical": true,
+  "packages": {
+    "Pillow": "12.0.0",
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 13.742,
+      "input_files": 44,
+      "inputs_sha256": "02b350325de599b62fda8e7c2cf1073cd4c62d6eb20a0cf57e5c3ef71e363049",
+      "matched_submitted": 9,
+      "output_sha256": {
+        "replay/arc.png": "88cd59f806a9da23dab05b6643b3290fbf44e00fc3e0b0f31deb32b1b69874ed",
+        "replay/band_summary.csv": "5a6051bac05d499da506219fa523ea8c9c5d0c2ac99d66f73b688d976a9f413d",
+        "replay/calibration.csv": "05df2a01023dd17668743cd24c6ec48b9917bba1c54de927c262fe9701652397",
+        "replay/checks.png": "b4aff29768efad92ba0140a0fe3cd2d2748e3b616888b33638483ec87eb68ca2",
+        "replay/flank_sensitivity.csv": "337e74ea93d3540ed83d95a9acd49ee0235c7d2227398231b2e166fbbd196ef1",
+        "replay/nulls.csv": "1d168e8b0ec1dd00e7619395c03c3af04d93ecd794d8205c2c31ca428ae0d7b3",
+        "replay/profile.csv": "96897c45bdd328e94274c80a319e4022a72a5f7a1544f11f1feb9fc02c680938",
+        "replay/sectors.csv": "227781d3e16de0d52795686e3e607b32ae84a217a3fde39f03caf5f473b03475",
+        "replay/summary.json": "2dfd6d7c425af05b41308f94425e532148a7f19e4c7763cac250c93f41f6bd4d"
+      },
+      "rc": 0,
+      "start": "2026-12-17T20:08:24Z",
+      "stderr_bytes": 0,
+      "stdout": "PASS  Optical ridge southeast of MLCG 0978 (association conditional)  |  inputs 43  |  positive 11/11  |  controls 0/132  |  injection recovered",
+      "tag": "coldA",
+      "utc": "2026-12-17T20:08:38Z",
+      "verifier_sha256": "92ba07c6f602006b923ef3395d47a307749febf52c480a650f457eb31d223d9c"
+    },
+    {
+      "elapsed": 13.571,
+      "input_files": 44,
+      "inputs_sha256": "02b350325de599b62fda8e7c2cf1073cd4c62d6eb20a0cf57e5c3ef71e363049",
+      "matched_submitted": 9,
+      "output_sha256": {
+        "replay/arc.png": "88cd59f806a9da23dab05b6643b3290fbf44e00fc3e0b0f31deb32b1b69874ed",
+        "replay/band_summary.csv": "5a6051bac05d499da506219fa523ea8c9c5d0c2ac99d66f73b688d976a9f413d",
+        "replay/calibration.csv": "05df2a01023dd17668743cd24c6ec48b9917bba1c54de927c262fe9701652397",
+        "replay/checks.png": "b4aff29768efad92ba0140a0fe3cd2d2748e3b616888b33638483ec87eb68ca2",
+        "replay/flank_sensitivity.csv": "337e74ea93d3540ed83d95a9acd49ee0235c7d2227398231b2e166fbbd196ef1",
+        "replay/nulls.csv": "1d168e8b0ec1dd00e7619395c03c3af04d93ecd794d8205c2c31ca428ae0d7b3",
+        "replay/profile.csv": "96897c45bdd328e94274c80a319e4022a72a5f7a1544f11f1feb9fc02c680938",
+        "replay/sectors.csv": "227781d3e16de0d52795686e3e607b32ae84a217a3fde39f03caf5f473b03475",
+        "replay/summary.json": "2dfd6d7c425af05b41308f94425e532148a7f19e4c7763cac250c93f41f6bd4d"
+      },
+      "rc": 0,
+      "start": "2026-12-17T20:08:38Z",
+      "stderr_bytes": 0,
+      "stdout": "PASS  Optical ridge southeast of MLCG 0978 (association conditional)  |  inputs 43  |  positive 11/11  |  controls 0/132  |  injection recovered",
+      "tag": "coldB",
+      "utc": "2026-12-17T20:08:52Z",
+      "verifier_sha256": "92ba07c6f602006b923ef3395d47a307749febf52c480a650f457eb31d223d9c"
+    }
+  ],
+  "start": "2026-12-17T20:08:24Z",
+  "submitted_sha256": {
+    "replay/arc.png": "88cd59f806a9da23dab05b6643b3290fbf44e00fc3e0b0f31deb32b1b69874ed",
+    "replay/band_summary.csv": "5a6051bac05d499da506219fa523ea8c9c5d0c2ac99d66f73b688d976a9f413d",
+    "replay/calibration.csv": "05df2a01023dd17668743cd24c6ec48b9917bba1c54de927c262fe9701652397",
+    "replay/checks.png": "b4aff29768efad92ba0140a0fe3cd2d2748e3b616888b33638483ec87eb68ca2",
+    "replay/flank_sensitivity.csv": "337e74ea93d3540ed83d95a9acd49ee0235c7d2227398231b2e166fbbd196ef1",
+    "replay/nulls.csv": "1d168e8b0ec1dd00e7619395c03c3af04d93ecd794d8205c2c31ca428ae0d7b3",
+    "replay/profile.csv": "96897c45bdd328e94274c80a319e4022a72a5f7a1544f11f1feb9fc02c680938",
+    "replay/sectors.csv": "227781d3e16de0d52795686e3e607b32ae84a217a3fde39f03caf5f473b03475",
+    "replay/summary.json": "2dfd6d7c425af05b41308f94425e532148a7f19e4c7763cac250c93f41f6bd4d"
+  },
+  "verifier_sha256": "92ba07c6f602006b923ef3395d47a307749febf52c480a650f457eb31d223d9c",
+  "work_root": "D:\\Claudestronomy_Cache\\mlcg0978_arc_v2"
+}
